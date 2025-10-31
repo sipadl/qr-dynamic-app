@@ -12,9 +12,13 @@
   --font-mono: var(--font-geist-mono);
 }
 
+input, textarea {
+  color: #171717;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #0a0a0a38;
     --foreground: #ededed;
   }
 }
